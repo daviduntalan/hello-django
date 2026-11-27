@@ -134,3 +134,13 @@ Open your web browser and go to http://127.0.0.1:8000. You should see "Hello, Wo
 &copy; 2026 by `David, Jr.`
 
 ![Screenshot of Workflow](ss-flow.png)
+
+# Getting started with WSL container
+This step-by-step guide will help you get started building and running Linux containers on Windows using `wslc.exe`, the container CLI that ships built in with WSL.
+
+`wslc.exe` provides a familiar CLI for building, shipping, and running containerized apps.
+
+## Overview of WSL container
+A container is a tool used to create, deploy, and run applications. Containers enable developers to package an app with all of the parts it needs (libraries, frameworks, dependencies, etc) and ship it all out as one package. Using a container ensures that the app will run the same regardless of any customized settings or previously installed libraries on the computer running it that could differ from the machine that was used to write and test the app's code. This permits developers to focus on writing code without worrying about the system that code will be run on.
+
+https://learn.microsoft.com/en-us/windows/wsl/tutorials/wsl-containers
