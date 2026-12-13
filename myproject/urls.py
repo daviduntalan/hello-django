@@ -21,5 +21,5 @@ urlpatterns = [
     # these functions list with arguments will route 
     # users that comes in via 127.0.0.1:8000/
     path('', include('pages.urls')), # -- this route to --> pages/urls.py
-    path('admin/', admin.site.urls),
+    path('admin/', admin.site.urls), # -- Django administration: user/pass: admin
 ]
