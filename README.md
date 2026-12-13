@@ -360,7 +360,7 @@ wslc exec django python manage.py migrate
 
 (Verify both are up with wslc container list—you should see both db and django running.)
 
-### Create super user inside your django container:
+### Create super user inside your django container
 
 ```cmd
 C:\temp\WSL-Containers\hello-django>wslc exec -it django python manage.py createsuperuser
@@ -424,7 +424,7 @@ class NoteAdmin(admin.ModelAdmin):
     list_display = ("id", "title", "created_at")
 ```
 
-(Once you rebuild/restart in Part 3, you'll run `createsuperuser` to log in at `http://127.0.0`.)
+(Once you rebuild/restart in Part 3, you'll run `createsuperuser` to log in at `http://127.0.0.1:8000/admin`.)
 
 ## Part 2: Add Custom Browser CRUD Pages (`http://127.0.0.1:8000`)
 
